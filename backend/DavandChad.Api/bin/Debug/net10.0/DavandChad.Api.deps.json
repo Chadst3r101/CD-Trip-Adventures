@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "DavandChad.Api/1.0.0": {
+        "runtime": {
+          "DavandChad.Api.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "DavandChad.Api/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
